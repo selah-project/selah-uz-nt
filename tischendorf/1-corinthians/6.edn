@@ -1,0 +1,393 @@
+{:verses
+ {1
+  [["Τολμᾷ" "jurʼat qiladimi"]
+   ["τις" "kimdir"]
+   ["ὑμῶν" "sizlarning"]
+   ["πρᾶγμα" "ish"]
+   ["ἔχων" "boʻlgan"]
+   ["πρὸς" "bilan"]
+   ["τὸν" "[art.]"]
+   ["ἕτερον" "boshqa"]
+   ["κρίνεσθαι" "sud qilinmoq"]
+   ["ἐπὶ" "oldida"]
+   ["τῶν" "[art.]"]
+   ["ἀδίκων," "adolatsizlarning"]
+   ["καὶ" "va"]
+   ["οὐχὶ" "ahvolan"]
+   ["ἐπὶ" "oldida"]
+   ["τῶν" "[art.]"]
+   ["ἁγίων;" "muqaddaslarning"]],
+  2
+  [["ἢ" "yoki"]
+   ["οὐκ" "bilmaysizmi"]
+   ["οἴδατε" "bilib"]
+   ["ὅτι" "ki"]
+   ["οἱ" "[art.]"]
+   ["ἅγιοι" "muqaddislar"]
+   ["τὸν" "[art.]"]
+   ["κόσμον" "olamni"]
+   ["κρινοῦσιν;" "sud qiladilar"]
+   ["καὶ" "va"]
+   ["εἰ" "agar"]
+   ["ἐν" "ichida"]
+   ["ὑμῖν" "sizlarning"]
+   ["κρίνεται" "sud qilinadi"]
+   ["ὁ" "[art.]"]
+   ["κόσμος," "olam"]
+   ["ἀνάξιοί" "arzimas"]
+   ["ἐστε" "boʻlsangizlar"]
+   ["κριτηρίων" "sudlarining"]
+   ["ἐλαχίστων;" "mayda-chuydalariga"]],
+  3
+  [["οὐκ" "bilmaysizmi"]
+   ["οἴδατε" "bilib"]
+   ["ὅτι" "ki"]
+   ["ἀγγέλους" "farishtalarni"]
+   ["κρινοῦμεν," "sud qilamiz"]
+   ["μήτιγε" "uchun axir"]
+   ["βιωτικά;" "dunyoviy ishlarni"]],
+  4
+  [["βιωτικὰ" "dunyoviy"]
+   ["μὲν" "bas"]
+   ["οὖν" "demak"]
+   ["κριτήρια" "sud ishlarini"]
+   ["ἐὰν" "agar"]
+   ["ἔχητε," "olsangizlar"]
+   ["τοὺς" "[art.]"]
+   ["ἐξουθενημένους" "mensimaganlarni"]
+   ["ἐν" "ichida"]
+   ["τῇ" "[art.]"]
+   ["ἐκκλησίᾳ" "jamoatning"]
+   ["τούτους" "shularni"]
+   ["καθίζετε;" "oʻtqazasizlarmi"]],
+  5
+  [["πρὸς" "uyat"]
+   ["ἐντροπὴν" "boʻlsin"]
+   ["ὑμῖν" "sizlarga"]
+   ["λέγω." "deyman"]
+   ["οὕτως" "shunday"]
+   ["οὐκ" "yoʻqmi"]
+   ["ἔνι" "bor"]
+   ["ἐν" "ichida"]
+   ["ὑμῖν" "sizlarning"]
+   ["οὐδεὶς" "hech kim"]
+   ["σοφὸς" "donishmand"]
+   ["ὃς" "u"]
+   ["δυνήσεται" "qodir"]
+   ["διακρῖναι" "hukm chiqarmoqqa"]
+   ["ἀνὰ" "oʻrtasiga"]
+   ["μέσον" "oʻrta"]
+   ["τοῦ" "[art.]"]
+   ["ἀδελφοῦ" "ukasining"]
+   ["αὐτοῦ;" "uning"]],
+  6
+  [["ἀλλὰ" "balki"]
+   ["ἀδελφὸς" "aka-uka"]
+   ["μετὰ" "bilan"]
+   ["ἀδελφοῦ" "aka-uka"]
+   ["κρίνεται," "sudlanadi"]
+   ["καὶ" "va"]
+   ["τοῦτο" "buni"]
+   ["ἐπὶ" "oldida"]
+   ["ἀπίστων;" "imaslarning"]],
+  7
+  [["ἤδη" "allaqachon"]
+   ["μὲν" "esa"]
+   ["ὅλως" "butunlay"]
+   ["ἥττημα" "kamchilik"]
+   ["ὑμῖν" "sizlarga"]
+   ["ἐστίν," "boʻlib"]
+   ["ὅτι" "chunki"]
+   ["κρίματα" "sudlar"]
+   ["ἔχετε" "qilasizlar"]
+   ["μεθ'" "bilan"]
+   ["ἑαυτῶν." "oʻzingizning"]
+   ["διατί" "nega"]
+   ["οὐχὶ" "yoʻqmi"]
+   ["μᾶλλον" "koʻproq"]
+   ["ἀδικεῖσθε;" "zulm qilasizlar"]
+   ["διατί" "nega"]
+   ["οὐχὶ" "yoʻqmi"]
+   ["μᾶλλον" "koʻproq"]
+   ["ἀποστερεῖσθε;" "mahrum qilinasizlar"]],
+  8
+  [["ἀλλὰ" "aksincha"]
+   ["ὑμεῖς" "sizlar"]
+   ["ἀδικεῖτε" "zulm qilasizlar"]
+   ["καὶ" "va"]
+   ["ἀποστερεῖτε," "mahrum qilasizlar"]
+   ["καὶ" "va"]
+   ["τοῦτο" "buni"]
+   ["ἀδελφούς." "aka-ukalarni"]],
+  9
+  [["ἢ" "yoki"]
+   ["οὐκ" "bilmaysizlarmi"]
+   ["οἴδατε" "bilasizlar"]
+   ["ὅτι" "ki"]
+   ["ἄδικοι" "adolatsizlar"]
+   ["θεοῦ" "Xudoning"]
+   ["βασιλείαν" "Shohligini"]
+   ["οὐ" "meros"]
+   ["κληρονομήσουσιν;" "qilib olmaydilar"]
+   ["μὴ" "aldoqnanglar"]
+   ["πλανᾶσθε·" "aldanasizlar"]
+   ["οὔτε" "na"]
+   ["πόρνοι" "zino qiluvchilar"]
+   ["οὔτε" "na"]
+   ["εἰδωλολάτραι" "butparastlar"]
+   ["οὔτε" "na"]
+   ["μοιχοὶ" "nikohsiz yashovchilar"]
+   ["οὔτε" "na"]
+   ["μαλακοὶ" "yumshoqlar"]
+   ["οὔτε" "na"]
+   ["ἀρσενοκοῖται" "gomoseksuallar"]],
+  10
+  [["οὔτε" "na"]
+   ["κλέπται" "oʻgʻrilar"]
+   ["οὔτε" "na"]
+   ["πλεονέκται," "tamaʼkorlar"]
+   ["οὐ" "yoʻq"]
+   ["μέθυσοι," "mastlar"]
+   ["οὐ" "yoʻq"]
+   ["λοίδοροι," "haqorat qiluvchilar"]
+   ["οὐχ" "yoʻq"]
+   ["ἅρπαγες" "talonchilar"]
+   ["βασιλείαν" "Shohligini"]
+   ["θεοῦ" "Xudoning"]
+   ["κληρονομήσουσιν." "meros qilib olmaydilar"]],
+  11
+  [["καὶ" "va"]
+   ["ταῦτά" "bularni"]
+   ["τινες" "baʼzilaringiz"]
+   ["ἦτε·" "edilar"]
+   ["ἀλλὰ" "lekin"]
+   ["ἀπελούσασθε," "yuvildingiz"]
+   ["ἀλλὰ" "lekin"]
+   ["ἡγιάσθητε," "muqaddas qilindingiz"]
+   ["ἀλλὰ" "lekin"]
+   ["ἐδικαιώθητε" "solih deb hisoblandingiz"]
+   ["ἐν" "ichida"]
+   ["τῷ" "[art.]"]
+   ["ὀνόματι" "ismga"]
+   ["τοῦ" "[art.]"]
+   ["κυρίου" "Rabbining"]
+   ["Ἰησοῦ" "Iso"]
+   ["Χριστοῦ" "Masihning"]
+   ["καὶ" "va"]
+   ["ἐν" "ichida"]
+   ["τῷ" "[art.]"]
+   ["πνεύματι" "Ruhi"]
+   ["τοῦ" "[art.]"]
+   ["θεοῦ" "Xudoning"]
+   ["ἡμῶν." "bizning"]],
+  12
+  [["Πάντα" "hamma narsa"]
+   ["μοι" "menga"]
+   ["ἔξεστιν," "ruxsat etilgan"]
+   ["ἀλλ'" "lekin"]
+   ["οὐ" "emas"]
+   ["πάντα" "hamma narsa"]
+   ["συμφέρει." "foydali"]
+   ["πάντα" "hamma narsa"]
+   ["μοι" "menga"]
+   ["ἔξεστιν," "ruxsat etilgan"]
+   ["ἀλλ'" "lekin"]
+   ["οὐκ" "emas"]
+   ["ἐγὼ" "men"]
+   ["ἐξουσιασθήσομαι" "boʻysundirilgan boʻlaman"]
+   ["ὑπό" "ostida"]
+   ["τινος." "biror narsaning"]],
+  13
+  [["τὰ" "[art.]"]
+   ["βρώματα" "ovqatlar"]
+   ["τῇ" "[art.]"]
+   ["κοιλίᾳ," "qoringa"]
+   ["καὶ" "va"]
+   ["ἡ" "[art.]"]
+   ["κοιλία" "qorin"]
+   ["τοῖς" "[art.]"]
+   ["βρώμασιν·" "ovqatlar uchun"]
+   ["ὁ" "[art.]"]
+   ["δὲ" "esa"]
+   ["θεὸς" "Xudo"]
+   ["καὶ" "ham"]
+   ["ταύτην" "buni"]
+   ["καὶ" "va"]
+   ["ταῦτα" "bularni"]
+   ["καταργήσει." "bekor qiladi"]
+   ["τὸ" "[art.]"]
+   ["δὲ" "esa"]
+   ["σῶμα" "tana"]
+   ["οὐ" "emas"]
+   ["τῇ" "[art.]"]
+   ["πορνείᾳ" "zino uchun"]
+   ["ἀλλὰ" "balki"]
+   ["τῷ" "[art.]"]
+   ["κυρίῳ," "Rabbi uchun"]
+   ["καὶ" "va"]
+   ["ὁ" "[art.]"]
+   ["κύριος" "Rabbi"]
+   ["τῷ" "[art.]"]
+   ["σώματι·" "tana uchun"]],
+  14
+  [["ὁ" "[art.]"]
+   ["δὲ" "esa"]
+   ["θεὸς" "Xudo"]
+   ["καὶ" "va"]
+   ["τὸν" "[art.]"]
+   ["κύριον" "Rabbini"]
+   ["ἤγειρεν" "tiriltirdi"]
+   ["καὶ" "va"]
+   ["ἡμᾶς" "bizni"]
+   ["ἐξεγερεῖ" "tiriltiradi"]
+   ["διὰ" "orqali"]
+   ["τῆς" "[art.]"]
+   ["δυνάμεως" "qudratining"]
+   ["αὐτοῦ." "Uning"]],
+  15
+  [["οὐκ" "mi"]
+   ["οἴδατε" "bilmaysizlar"]
+   ["ὅτι" "ki"]
+   ["τὰ" "[art.]"]
+   ["σώματα" "tanalaringiz"]
+   ["ὑμῶν" "sizning"]
+   ["μέλη" "aʼzolar"]
+   ["Χριστοῦ" "Masihning"]
+   ["ἐστιν;" "dirlar"]
+   ["ἄρας" "olib"]
+   ["οὖν" "u holda"]
+   ["τὰ" "[art.]"]
+   ["μέλη" "aʼzolarni"]
+   ["τοῦ" "[art.]"]
+   ["Χριστοῦ" "Masihning"]
+   ["ποιήσω" "qilaymi"]
+   ["πόρνης" "fohishaning"]
+   ["μέλη;" "aʼzolar"]
+   ["μὴ" "mi"]
+   ["γένοιτο." "boʻlsin"]],
+  16
+  [["ἢ" "yoki"]
+   ["οὐκ" "mi"]
+   ["οἴδατε" "bilmaysizlar"]
+   ["ὅτι" "ki"]
+   ["ὁ" "[art.]"]
+   ["κολλώμενος" "yopishgan"]
+   ["τῇ" "[art.]"]
+   ["πόρνῃ" "fohishaga"]
+   ["ἓν" "bir"]
+   ["σῶμά" "tana"]
+   ["ἐστιν;" "dir"]
+   ["ἔσονται" "boʻladilar"]
+   ["γάρ," "chunki"]
+   ["φησίν," "deydi"]
+   ["οἱ" "[art.]"]
+   ["δύο" "ikki"]
+   ["εἰς" "bitta"]
+   ["σάρκα" "tana"]
+   ["μίαν." "bir"]],
+  17
+  [["ὁ" "[art.]"]
+   ["δὲ" "esa"]
+   ["κολλώμενος" "yopishgan"]
+   ["τῷ" "[art.]"]
+   ["κυρίῳ" "Rabbiga"]
+   ["ἓν" "bir"]
+   ["πνεῦμά" "ruh"]
+   ["ἐστιν." "dir"]],
+  18
+  [["φεύγετε" "Qochingiz"]
+   ["τὴν" "[art.]"]
+   ["πορνείαν·" "zino qilishdan"]
+   ["πᾶν" "har qanday"]
+   ["ἁμάρτημα" "gunoh"]
+   ["ὃ" "qaysi"]
+   ["ἐὰν" "agar"]
+   ["ποιήσῃ" "qilsa"]
+   ["ἄνθρωπος" "inson"]
+   ["ἐκτὸς" "tashqari"]
+   ["τοῦ" "[art.]"]
+   ["σώματός" "tanning"]
+   ["ἐστιν," "boʻladi"]
+   ["ὁ" "[art.]"]
+   ["δὲ" "esa"]
+   ["πορνεύων" "zinokor"]
+   ["εἰς" "oʻz"]
+   ["τὸ" "[art.]"]
+   ["ἴδιον" "oʻzining"]
+   ["σῶμα" "tanigaа"]
+   ["ἁμαρτάνει." "gunoh qiladi"]],
+  19
+  [["ἢ" "Yoki"]
+   ["οὐκ" "bilmaysizlarmi"]
+   ["οἴδατε" "ki"]
+   ["ὅτι" "nega"]
+   ["τὸ" "[art.]"]
+   ["σῶμα" "taningiz"]
+   ["ὑμῶν" "sizlarning"]
+   ["ναὸς" "maʼbad"]
+   ["τοῦ" "[art.]"]
+   ["ἐν" "ichingizda"]
+   ["ὑμῖν" "sizlarda"]
+   ["ἁγίου" "Muqaddas"]
+   ["πνεύματός" "Ruhning"]
+   ["ἐστιν," "dir"]
+   ["οὗ" "unki"]
+   ["ἔχετε" "olgansizlar"]
+   ["ἀπὸ" "dan"]
+   ["θεοῦ," "Xudodan"]
+   ["καὶ" "va"]
+   ["οὐκ" "emas"]
+   ["ἐστὲ" "sizlarning"]
+   ["ἑαυτῶν;" "oʻzlaringizning"]],
+  20
+  [["ἠγοράσθητε" "sotib olindingiz"]
+   ["γὰρ" "chunki"]
+   ["τιμῆς·" "narx"]
+   ["δοξάσατε" "shon-sharaf bilan ulugʻlang"]
+   ["δὴ" "endi"]
+   ["τὸν" "[art.]"]
+   ["θεὸν" "Xudoni"]
+   ["ἐν" "ichida"]
+   ["τῷ" "[art.]"]
+   ["σώματι" "tanda"]
+   ["ὑμῶν." "sizlarning"]]},
+ :book :1-corinthians,
+ :state :generated,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :lang :uz,
+ :chapter 6,
+ :sweep
+ [{:step :article-mark,
+   :at "2026-10-13T15:54:44.407613557Z",
+   :mark "[art.]",
+   :folded 34}],
+ :receipts
+ {7 "2026-10-10T18:48:31.672440508Z",
+  20 "2026-10-10T18:48:31.672440508Z",
+  1 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  17 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  19 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  16 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  18 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z"},
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "264a139613e3627fb966cf8e63315e239abb6ac0d1fa6edfe715897ba3c8230e"}},
+ :model "glm-5.3"}

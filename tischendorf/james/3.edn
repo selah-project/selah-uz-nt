@@ -1,0 +1,345 @@
+{:lang :uz,
+ :book :james,
+ :chapter 3,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "c461663c4ccac87b028614a6ccaa0192e331b345c7914e645f96d9600600a5a3"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z",
+  16 "2026-10-10T18:48:31.672440508Z",
+  17 "2026-10-10T18:48:31.672440508Z",
+  18 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Μὴ" "yoʻq"]
+   ["πολλοὶ" "koʻp"]
+   ["διδάσκαλοι" "oʻqituvchilar"]
+   ["γίνεσθε," "boʻlmang"]
+   ["ἀδελφοί" "aka-ukalar"]
+   ["μου," "mening"]
+   ["εἰδότες" "bilgan holda"]
+   ["ὅτι" "ki"]
+   ["μεῖζον" "kattaroq"]
+   ["κρίμα" "hukm"]
+   ["λημψόμεθα." "olamiz"]],
+  2
+  [["πολλὰ" "koʻp narsalarda"]
+   ["γὰρ" "chunki"]
+   ["πταίομεν" "aqmaymiz"]
+   ["ἅπαντες." "hammamiz"]
+   ["εἴ" "agar"]
+   ["τις" "kimdir"]
+   ["ἐν" "ichida"]
+   ["λόγῳ" "soʻz"]
+   ["οὐ" "yoʻq"]
+   ["πταίει," "aqmaydi"]
+   ["οὗτος" "u"]
+   ["τέλειος" "komil"]
+   ["ἀνήρ," "kishi"]
+   ["δυνατὸς" "qodir"]
+   ["χαλιναγωγῆσαι" "yuguzmoq"]
+   ["καὶ" "va"]
+   ["ὅλον" "butun"]
+   ["τὸ" "[art.]"]
+   ["σῶμα." "tana"]],
+  3
+  [["εἰ" "agar"]
+   ["δὲ" "esa"]
+   ["τῶν" "[art.]"]
+   ["ἵππων" "otlarning"]
+   ["τοὺς" "[art.]"]
+   ["χαλινοὺς" "yuganlarni"]
+   ["εἰς" "ichiga"]
+   ["τὰ" "[art.]"]
+   ["στόματα" "ogʻizlarga"]
+   ["βάλλομεν" "solamiz"]
+   ["εἰς" "ichiga"]
+   ["τὸ" "[art.]"]
+   ["πείθεσθαι" "itoat qilishga"]
+   ["αὐτοὺς" "ularni"]
+   ["ἡμῖν," "bizga"]
+   ["καὶ" "va"]
+   ["ὅλον" "butun"]
+   ["τὸ" "[art.]"]
+   ["σῶμα" "tana"]
+   ["αὐτῶν" "ularning"]
+   ["μετάγομεν." "boshqaramiz"]],
+  4
+  [["ἰδοὺ" "qarang"]
+   ["καὶ" "va"]
+   ["τὰ" "[art.]"]
+   ["πλοῖα," "kemalar"]
+   ["τηλικαῦτα" "shunday katta"]
+   ["ὄντα" "boʻlib"]
+   ["καὶ" "va"]
+   ["ὑπὸ" "tomonidan"]
+   ["ἀνέμων" "shamollarning"]
+   ["σκληρῶν" "qattiq"]
+   ["ἐλαυνόμενα," "sudrab ketib"]
+   ["μετάγεται" "buriladi"]
+   ["ὑπὸ" "tomonidan"]
+   ["ἐλαχίστου" "eng kichik"]
+   ["πηδαλίου" "rulning"]
+   ["ὅπου" "qayerda"]
+   ["ἡ" "[art.]"]
+   ["ὁρμὴ" "mayl"]
+   ["τοῦ" "[art.]"]
+   ["εὐθύνοντος" "boshqaruvchining"]
+   ["βούλεται·" "istaydi"]],
+  5
+  [["οὕτως" "shunday"]
+   ["καὶ" "va"]
+   ["ἡ" "[art.]"]
+   ["γλῶσσα" "til"]
+   ["μικρὸν" "kichik"]
+   ["μέλος" "aʼzo"]
+   ["ἐστὶν" "dir"]
+   ["καὶ" "va"]
+   ["μεγάλα" "katta narsalarni"]
+   ["αὐχεῖ." "maqtaydi"]
+   ["ἰδοὺ" "qarang"]
+   ["ἡλίκον" "qanchalik katta"]
+   ["πῦρ" "olov"]
+   ["ἡλίκην" "qanchalik katta"]
+   ["ὕλην" "oʻrmonni"]
+   ["ἀνάπτει·" "yoqadi"]],
+  6
+  [["ἡ" "[art.]"]
+   ["γλῶσσα" "til"]
+   ["πῦρ," "olov"]
+   ["ὁ" "[art.]"]
+   ["κόσμος" "olam"]
+   ["τῆς" "[art.]"]
+   ["ἀδικίας," "adolatsizlikning"]
+   ["ἡ" "[art.]"]
+   ["γλῶσσα" "til"]
+   ["καθίσταται" "qoʻyiladi"]
+   ["ἐν" "ichida"]
+   ["τοῖς" "[art.]"]
+   ["μέλεσιν" "aʼzolarimizning"]
+   ["ἡμῶν," "bizning"]
+   ["ἡ" "[art.]"]
+   ["σπιλοῦσα" "dogʻlab"]
+   ["ὅλον" "butun"]
+   ["τὸ" "[art.]"]
+   ["σῶμα" "tana"]
+   ["καὶ" "va"]
+   ["φλογίζουσα" "yoqib"]
+   ["τὸν" "[art.]"]
+   ["τροχὸν" "gʻildirakni"]
+   ["τῆς" "[art.]"]
+   ["γενέσεως" "tugʻilishning"]
+   ["καὶ" "va"]
+   ["φλογιζομένη" "yoqilib"]
+   ["ὑπὸ" "tomonidan"]
+   ["τῆς" "[art.]"]
+   ["γεέννης." "Gehennaning"]],
+  7
+  [["πᾶσα" "har bir"]
+   ["γὰρ" "chunki"]
+   ["φύσις" "tabiat"]
+   ["θηρίων" "yovvoyi hayvonlarning"]
+   ["τε" "ham"]
+   ["καὶ" "va"]
+   ["πετεινῶν" "qushlarning"]
+   ["ἑρπετῶν" "sudralib yuruvchilarning"]
+   ["τε" "ham"]
+   ["καὶ" "va"]
+   ["ἐναλίων" "dengizdagilarning"]
+   ["δαμάζεται" "boʻysundiriladi"]
+   ["καὶ" "va"]
+   ["δεδάμασται" "boʻysundirilgan"]
+   ["τῇ" "[art.]"]
+   ["φύσει" "tabiat bilan"]
+   ["τῇ" "[art.]"]
+   ["ἀνθρωπίνῃ·" "insoniy"]],
+  8
+  [["τὴν" "[art.]"]
+   ["δὲ" "esa"]
+   ["γλῶσσαν" "tilni"]
+   ["οὐδεὶς" "hech kim"]
+   ["δύναται" "qodir"]
+   ["ἀνθρώπων" "odamlar"]
+   ["δαμάσαι·" "boʻysundirishga"]
+   ["ἀκατάστατον" "toʻxtovsiz"]
+   ["κακόν," "yomon"]
+   ["μεστὴ" "toʻla"]
+   ["ἰοῦ" "zahar"]
+   ["θανατηφόρου." "oʻlim keltiruvchi"]],
+  9
+  [["ἐν" "unda"]
+   ["αὐτῇ" "u"]
+   ["εὐλογοῦμεν" "olqishlaymiz"]
+   ["τὸν" "[art.]"]
+   ["κύριον" "Rabboni"]
+   ["καὶ" "va"]
+   ["πατέρα," "Otani"]
+   ["καὶ" "va"]
+   ["ἐν" "unda"]
+   ["αὐτῇ" "u"]
+   ["καταρώμεθα" "laʼnatlaymiz"]
+   ["τοὺς" "[art.]"]
+   ["ἀνθρώπους" "odamlarni"]
+   ["τοὺς" "[art.]"]
+   ["καθ'" "boʻyicha"]
+   ["ὁμοίωσιν" "oʻxshashlik"]
+   ["θεοῦ" "Xudoning"]
+   ["γεγονότας·" "boʻlganlarni"]],
+  10
+  [["ἐκ" "dan"]
+   ["τοῦ" "[art.]"]
+   ["αὐτοῦ" "uning"]
+   ["στόματος" "ogʻiz"]
+   ["ἐξέρχεται" "chiqadi"]
+   ["εὐλογία" "olqish"]
+   ["καὶ" "va"]
+   ["κατάρα." "laʼnat"]
+   ["οὐ" "yoʻq"]
+   ["χρή," "kerak"]
+   ["ἀδελφοί" "aka-ukalar"]
+   ["μου," "mening"]
+   ["ταῦτα" "bu"]
+   ["οὕτως" "shunday"]
+   ["γίνεσθαι." "boʻlishi"]],
+  11
+  [["μήτι" "mi"]
+   ["ἡ" "[art.]"]
+   ["πηγὴ" "buloq"]
+   ["ἐκ" "dan"]
+   ["τῆς" "[art.]"]
+   ["αὐτῆς" "uning"]
+   ["ὀπῆς" "oʻra"]
+   ["βρύει" "oqib chiqadi"]
+   ["τὸ" "[art.]"]
+   ["γλυκὺ" "shirin"]
+   ["καὶ" "va"]
+   ["τὸ" "[art.]"]
+   ["πικρόν;" "achchiq"]],
+  12
+  [["μὴ" "mi"]
+   ["δύναται," "qodir"]
+   ["ἀδελφοί" "aka-ukalar"]
+   ["μου," "mening"]
+   ["συκῆ" "anjir daraxti"]
+   ["ἐλαίας" "zaytun mevalarini"]
+   ["ποιῆσαι" "berishga"]
+   ["ἢ" "yoki"]
+   ["ἄμπελος" "tok"]
+   ["σῦκα;" "anjirlar"]
+   ["οὔτε" "na"]
+   ["ἁλυκὸν" "shoʻr"]
+   ["γλυκὺ" "shirin"]
+   ["ποιῆσαι" "qilib"]
+   ["ὕδωρ." "suvni"]],
+  13
+  [["τίς" "Kim"]
+   ["σοφὸς" "donishmand"]
+   ["καὶ" "va"]
+   ["ἐπιστήμων" "bilimli"]
+   ["ἐν" "ichingizda"]
+   ["ὑμῖν;" "sizlarda"]
+   ["δειξάτω" "koʻrsatsin"]
+   ["ἐκ" "dan"]
+   ["τῆς" "[art.]"]
+   ["καλῆς" "yaxshi"]
+   ["ἀναστροφῆς" "yurish-turishning"]
+   ["τὰ" "[art.]"]
+   ["ἔργα" "ishlarini"]
+   ["αὐτοῦ" "uning"]
+   ["ἐν" "ichida"]
+   ["πραΰτητι" "muloyimlik"]
+   ["σοφίας." "donolikning"]],
+  14
+  [["εἰ" "agar"]
+   ["δὲ" "esa"]
+   ["ζῆλον" "hasad"]
+   ["πικρὸν" "achchiq"]
+   ["ἔχετε" "sizda bor"]
+   ["καὶ" "va"]
+   ["ἐριθείαν" "rixsat"]
+   ["ἐν" "ichida"]
+   ["τῇ" "[art.]"]
+   ["καρδίᾳ" "qalb"]
+   ["ὑμῶν," "sizning"]
+   ["μὴ" "mа"]
+   ["κατακαυχᾶσθε" "magʻrurlanganingizcha"]
+   ["τῆς" "[art.]"]
+   ["ἀληθείας" "haqiqatning"]
+   ["καὶ" "va"]
+   ["ψεύδεσθε." "yolgʻon gapirishingizcha"]],
+  15
+  [["οὐκ" "emas"]
+   ["ἔστιν" "bu"]
+   ["αὕτη" "bu"]
+   ["ἡ" "[art.]"]
+   ["σοφία" "donolik"]
+   ["ἄνωθεν" "yuqoridan"]
+   ["κατερχομένη," "tushadigan"]
+   ["ἀλλὰ" "lekin"]
+   ["ἐπίγειος," "dunyoviy"]
+   ["ψυχική," "joniy"]
+   ["δαιμονιώδης·" "jinnilarcha"]],
+  16
+  [["ὅπου" "qayerda"]
+   ["γὰρ" "chunki"]
+   ["ζῆλος" "hasad"]
+   ["καὶ" "va"]
+   ["ἐριθεία," "rixsat"]
+   ["ἐκεῖ" "u yerda"]
+   ["ἀκαταστασία" "tartibsizlik"]
+   ["καὶ" "va"]
+   ["πᾶν" "har qanday"]
+   ["φαῦλον" "yomon"]
+   ["πρᾶγμα." "ish"]],
+  17
+  [["ἡ" "[art.]"]
+   ["δὲ" "esa"]
+   ["ἄνωθεν" "yuqoridan"]
+   ["σοφία" "donolik"]
+   ["πρῶτον" "avvalo"]
+   ["μὲν" "darhol"]
+   ["ἁγνή" "pok"]
+   ["ἐστιν," "dir"]
+   ["ἔπειτα" "soʻng"]
+   ["εἰρηνική," "tinchlikparvar"]
+   ["ἐπιεικής," "muloyim"]
+   ["εὐπειθής," "itoatkor"]
+   ["μεστὴ" "toʻla"]
+   ["ἐλέους" "rahmdillik"]
+   ["καὶ" "va"]
+   ["καρπῶν" "mevalar"]
+   ["ἀγαθῶν," "yaxshilikning"]
+   ["ἀδιάκριτος," "tomonkorsiz"]
+   ["ἀνυπόκριτος·" "riyosiz"]],
+  18
+  [["καρπὸς" "meva"]
+   ["δὲ" "esa"]
+   ["δικαιοσύνης" "adolatning"]
+   ["ἐν" "ichida"]
+   ["εἰρήνῃ" "tinchlikda"]
+   ["σπείρεται" "ekiladi"]
+   ["τοῖς" "[art.]"]
+   ["ποιοῦσιν" "qiluvchilarga"]
+   ["εἰρήνην." "tinchlikni"]]}}
